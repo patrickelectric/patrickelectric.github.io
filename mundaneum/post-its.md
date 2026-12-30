@@ -280,3 +280,6 @@ A masterpiece is never born from mediocrity, but from deviation.
 
 Onde está a vida que perdemos vivendo? Onde está a sabedoria que perdemos no conhecimento? Onde está o conhecimento que perdemos na informação?
 - T. S. Eliot
+
+A verdadeira viagem de descobrimento não consiste em procurar novas paisagens, mas em ter novos olhos
+- Marcel Proust
